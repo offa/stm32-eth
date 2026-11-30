@@ -1,18 +1,18 @@
-# [Stm32 Eth](https://github.com/offa/stm32-eth)
+# [STM32 Eth](https://github.com/offa/stm32-eth)
 
 [![CI](https://github.com/offa/stm32-eth/workflows/ci/badge.svg)](https://github.com/offa/stm32-eth/actions)
 [![GitHub release](https://img.shields.io/github/release/offa/stm32-eth.svg)](https://github.com/offa/stm32-eth/releases)
 [![License](https://img.shields.io/badge/license-GPLv3-yellow.svg)](LICENSE)
 ![C++](https://img.shields.io/badge/c++-20-green.svg)
 
-Ethernet connectivity for *Stm32F4* Boards using W5100 Ethernet controller.
+Ethernet connectivity for *STM32F4* boards using a W5100 Ethernet controller.
 
 
 ## • Requirements
 
- - [**CMake**](http://www.cmake.org/)
+ - [**CMake**](https://cmake.org/)
  - [**CppUTest**](https://github.com/cpputest/cpputest) – *(Optional)*
- - [**GNU ARM Embedded Toolchain**](https://developer.arm.com/open-source/gnu-toolchain/gnu-rm) (*arm-none-eabi-gcc*)
+ - [**Arm GNU Toolchain**](https://developer.arm.com/tools-and-software/gnu-toolchain) (*arm-none-eabi-gcc*)
 
 
 ## • Testing
@@ -29,14 +29,14 @@ make unittest
 Executing tests using CTest: `make test` or `ctest`. For `unittest` it's possible to switch verbosity by CMake option.
 
 
-## • Integration Test
+## • Integration Tests
 
-Integration Test for *Stm32F4* are enabled by the `INTEGRATIONTEST` option. The target `stm32-eth-it` is available as *ELF* (default) and *HEX*.
+Integration tests for *STM32F4* are enabled by the `INTEGRATIONTEST` option. The target `stm32-eth-it` is available as *ELF* (default) and *HEX*.
 
 
 ## • Flashing (OpenOCD)
 
-Both *ELF*- and *HEX*-files can be flashed using [***OpenOCD***](http://openocd.org/):
+Both *ELF* and *HEX* files can be flashed using [***OpenOCD***](https://openocd.org/):
 
 ```sh
 $ openocd -f stm32f4discovery.cfg
@@ -51,15 +51,15 @@ $ telnet localhost 4444
 
 ## • Wiring & Pin Assignment
 
-#### W5100 Wiring
+### W5100 Wiring
 
-Connect ***Reset*** and ***3.3 V*** with **4.7 kΩ Resistor**.
+Connect ***Reset*** and ***3.3 V*** with a **4.7 kΩ resistor**.
 
 [![W5100 Pin Assignment](doc/W5100-Pin-Assignment-Scaled.png?raw=true)](doc/W5100-Pin-Assignment.png?raw=true)
 
-#### Stm32 Pin Assignment
+### STM32 Pin Assignment
 
-| Pin  | Stm32 |
+| Pin  | STM32 |
 |:----:|:-----:|
 | MOSI | PB15  |
 | MISO | PB14  |
@@ -88,4 +88,4 @@ Connect ***Reset*** and ***3.3 V*** with **4.7 kΩ Resistor**.
 
 ### Third party licenses
 
-The License does ***not*** apply to files of [*system*](system/) directory. Files included in the [*system*](system/) folder are licensed under different conditions – please refer to it's files for more details.
+The License does ***not*** apply to files in the [*system*](system/) directory. Files included in the [*system*](system/) folder are licensed under different conditions – please refer to its files for more details.
